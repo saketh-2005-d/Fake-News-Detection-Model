@@ -1,0 +1,28 @@
+{
+    "model_type": "xgboost",
+    "feature_names": [
+        "title_length",
+        "num_punctuation",
+        "num_uppercase",
+        "num_exclamation",
+        "avg_word_length",
+        "sentiment_score",
+        "claim_density",
+        "source_credibility",
+        "sharing_velocity",
+        "engagement_rate"
+    ],
+    "training_history": {
+        "timestamp": "2026-02-28T22:44:38.011726",
+        "train_samples": 400,
+        "model_type": "xgboost",
+        "train_metrics": {
+            "accuracy": 0.965,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888,
+            "roc_auc": 0.9471861471861472
+        }
+    },
+    "timestamp": "2026-02-28T22:44:38.109467"
+}
